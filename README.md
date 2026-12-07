@@ -14,7 +14,7 @@ oCompute the MAC by applying the hash function to the combination of the message
 oThe recipient, who knows the secret key ( K computes the MAC using the received message ( M ) and the same hash function.
 oThe recipient compares the computed MAC with the received MAC. If they match, the message is authentic and unchanged.
 Security: The security of the MAC relies on the secret key ( K ) and the strength of the hash function ( H ), ensuring that an attacker cannot forge a valid MAC without knowledge of the key.
-
+.
 ## Program:
 ```
 import hmac
